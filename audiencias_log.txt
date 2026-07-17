@@ -1,0 +1,2 @@
+[12/02/2026 10:47:05] Usuario: admin | Acao: Marcou audiencia | Audiencia ID: 1
+[12/02/2026 10:58:51] Usuario: admin | Acao: Marcou audiencia | Audiencia ID: 2
